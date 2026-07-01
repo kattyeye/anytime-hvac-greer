@@ -19,8 +19,8 @@ export const SITE = {
   // ── Hero content ──────────────────────────────────────────
   hero: {
     eyebrow:   "Greer, SC · Licensed & Insured",
-    headline1: "Call Anytime.",
-    headline2: "Fixed Fast.",
+    headline1: "Fast Service.",
+    headline2: "Fair Price.",
     sub:       "Greer's trusted heating and cooling team. Exceptional service, quality workmanship, and lasting relationships with every customer we serve.",
     cta1:      "Get a Free Estimate",
     cta2:      "Call Now",
