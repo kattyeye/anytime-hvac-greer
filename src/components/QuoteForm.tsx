@@ -9,7 +9,7 @@ import { SITE, ACCENT } from "@/config/site";
 //    3. Paste it below
 //    4. Add the client's email as the notification recipient in Formspree dashboard
 // ─────────────────────────────────────────────────────────────
-const FORMSPREE_ID = "xyzabcde"; // ← REPLACE THIS
+const FORMSPREE_ID = "mqevyljn";
 
 export default function QuoteForm() {
   const { eyebrow, headline, sub, services } = SITE.form;
